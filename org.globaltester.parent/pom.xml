@@ -20,11 +20,7 @@
 
     <jacoco-version>0.8.12</jacoco-version>
 
-	<!-- Does not work properly; use -D instead
-	<sonar.coverage.jacoco.xmlReportPaths>
-		${project.reporting.outputDirectory}/jacoco-aggregate/jacoco.xml
-	</sonar.coverage.jacoco.xmlReportPaths>
-	-->
+	<sonar.coverage.jacoco.xmlReportPaths>../../jacoco-aggregate/jacoco.xml</sonar.coverage.jacoco.xmlReportPaths>
 
     <sonar.language>java</sonar.language>
     <sonar-maven-plugin.version>4.0.0.4121</sonar-maven-plugin.version>
@@ -35,7 +31,6 @@
     <sonar.dynamicAnalysis>reuseReports</sonar.dynamicAnalysis>
 
     <junit.version>4.13.2</junit.version>
-    <!-- <maven-surefire.version>2.22.2</maven-surefire.version> -->
     <maven-surefire.version>3.3.0</maven-surefire.version>
     <build-helper-maven-plugin.version>3.6.0</build-helper-maven-plugin.version>
 
