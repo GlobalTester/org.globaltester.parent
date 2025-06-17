@@ -155,10 +155,10 @@
       <activation>
         <activeByDefault>true</activeByDefault>
       </activation>
-
       <build>
         <plugins>
           <plugin>
+		    <!-- Binds by default to the lifecycle phase: integration-test -->
             <groupId>org.eclipse.tycho</groupId>
             <artifactId>tycho-surefire-plugin</artifactId>
             <version>${tycho.version}</version>
@@ -173,6 +173,7 @@
               <systemProperties>
                 <org.globaltester.control.soap.port>${org.globaltester.control.soap.port}</org.globaltester.control.soap.port>
               </systemProperties>
+              <deleteOsgiDataDirectory>false</deleteOsgiDataDirectory>
               <!-- <reactorConcurrencyLevel>2</reactorConcurrencyLevel> -->
             </configuration>
           </plugin>
