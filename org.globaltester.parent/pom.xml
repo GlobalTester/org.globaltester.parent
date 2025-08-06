@@ -151,37 +151,6 @@
 
   <profiles>
     <profile>
-      <id>tycho-surefire</id>
-      <activation>
-        <activeByDefault>true</activeByDefault>
-      </activation>
-      <build>
-        <plugins>
-          <plugin>
-		    <!-- Binds by default to the lifecycle phase: integration-test -->
-            <groupId>org.eclipse.tycho</groupId>
-            <artifactId>tycho-surefire-plugin</artifactId>
-            <version>${tycho.version}</version>
-            <configuration>
-              <includes>
-                <include>**/*Test.class</include>
-                <include>**/*Crossover.class</include>
-                <include>**/*Integration.class</include>
-              </includes>
-              <useUIHarness>true</useUIHarness>
-              <product>org.globaltester.platform.product</product>
-              <systemProperties>
-                <org.globaltester.control.soap.port>${org.globaltester.control.soap.port}</org.globaltester.control.soap.port>
-              </systemProperties>
-              <deleteOsgiDataDirectory>false</deleteOsgiDataDirectory>
-              <!-- <reactorConcurrencyLevel>2</reactorConcurrencyLevel> -->
-            </configuration>
-          </plugin>
-        </plugins>
-      </build>
-    </profile>
-
-    <profile>
       <id>jacoco</id>
       <activation>
         <activeByDefault>false</activeByDefault>
@@ -192,9 +161,11 @@
             <groupId>org.jacoco</groupId>
             <artifactId>jacoco-maven-plugin</artifactId>
             <version>${jacoco-version}</version>
+			<!--
 			<configuration>
     			<propertyName>tycho.testArgLine</propertyName>
   			</configuration>
+  			-->
             <executions>
               <execution>
                 <id>pre-unit-test</id>
