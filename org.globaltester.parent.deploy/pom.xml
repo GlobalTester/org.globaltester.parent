@@ -23,6 +23,11 @@
 		<p2.ws2>gtk</p2.ws2>
 		<p2.arch2>x86_64</p2.arch2>
 		<assembly2>${project.parent.basedir}/assembly-linux-gtk-x86_64.xml</assembly2>
+		<productDestination3>${project.build.directory}/products/${project.artifactId}/linux/gtk/aarh64</productDestination3>
+		<p2.os3>linux</p2.os3>
+		<p2.ws3>gtk</p2.ws3>
+		<p2.arch3>aarch64</p2.arch3>
+		<assembly3>${project.parent.basedir}/assembly-linux-gtk-aarch64.xml</assembly3>
 	</properties>
 
 	<profiles>

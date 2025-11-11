@@ -1,0 +1,13 @@
+<assembly>
+    <id>linux.gtk.aarch64</id>
+    <formats>
+        <format>zip</format>
+    </formats>
+    <fileSets>
+        <fileSet>
+            <directory>target/products/${project.artifactId}/linux/gtk/aarch64</directory>
+            <outputDirectory/>
+        </fileSet>
+    </fileSets>
+</assembly>
+
